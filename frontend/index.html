@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EnergyWise AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>⚡ EnergyWise AI</h1>
+    <p>Smart Energy Consumption Monitoring System</p>
+</header>
+
+<main>
+    <section class="card">
+        <h2>Analyze Energy Consumption</h2>
+
+        <label for="appliance">Appliance</label>
+        <select id="appliance">
+            <option>Fan</option>
+            <option>Air Conditioner</option>
+            <option>Light</option>
+            <option>Refrigerator</option>
+            <option>Television</option>
+            <option>Other</option>
+        </select>
+
+        <label for="units">Electricity Units (kWh)</label>
+        <input type="number" id="units" min="0" step="any" placeholder="e.g. 100">
+
+        <label for="rate">Rate per Unit (₹)</label>
+        <input type="number" id="rate" min="0" step="any" placeholder="e.g. 8">
+
+        <button onclick="analyzeEnergy()">Analyze Energy</button>
+
+        <div id="result" aria-live="polite"></div>
+    </section>
+
+    <section class="card">
+        <h2>Energy Usage History</h2>
+        <button onclick="loadRecords()">Refresh History</button>
+        <div id="history"></div>
+    </section>
+</main>
+
+<footer>EnergyWise AI | Open Innovation Project</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
